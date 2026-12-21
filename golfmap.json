@@ -5,8 +5,8 @@
  "start_url": "./golfmap.html?launch=1",
  "scope": "./golfmap.html",
  "display": "standalone",
- "background_color": "#14607f",
- "theme_color": "#14607f",
+ "background_color": "#1f1f1f",
+ "theme_color": "#1f1f1f",
  "icons": [
   {
    "src": "golfmap.png",

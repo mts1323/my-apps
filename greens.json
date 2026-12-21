@@ -5,8 +5,8 @@
  "start_url": "./greens.html?launch=1",
  "scope": "./greens.html",
  "display": "standalone",
- "background_color": "#1f6b3a",
- "theme_color": "#1f6b3a",
+ "background_color": "#1f1f1f",
+ "theme_color": "#1f1f1f",
  "icons": [
   {
    "src": "greens.png",

@@ -5,8 +5,8 @@
  "start_url": "./books.html?launch=1",
  "scope": "./books.html",
  "display": "standalone",
- "background_color": "#7a1f38",
- "theme_color": "#7a1f38",
+ "background_color": "#1f1f1f",
+ "theme_color": "#1f1f1f",
  "icons": [
   {
    "src": "books.png",

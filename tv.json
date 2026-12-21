@@ -1,0 +1,24 @@
+{
+ "id": "./tv.html",
+ "name": "TV & Movies",
+ "short_name": "TV & Movies",
+ "start_url": "./tv.html?launch=1",
+ "scope": "./tv.html",
+ "display": "standalone",
+ "background_color": "#1d3fc4",
+ "theme_color": "#1d3fc4",
+ "icons": [
+  {
+   "src": "tv.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "tv.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

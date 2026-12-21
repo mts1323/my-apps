@@ -1,0 +1,24 @@
+{
+ "id": "./books.html",
+ "name": "Books",
+ "short_name": "Books",
+ "start_url": "./books.html?launch=1",
+ "scope": "./books.html",
+ "display": "standalone",
+ "background_color": "#7a1f38",
+ "theme_color": "#7a1f38",
+ "icons": [
+  {
+   "src": "books.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "books.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

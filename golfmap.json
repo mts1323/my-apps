@@ -1,0 +1,24 @@
+{
+ "id": "./golfmap.html",
+ "name": "Golf Map",
+ "short_name": "Golf Map",
+ "start_url": "./golfmap.html?launch=1",
+ "scope": "./golfmap.html",
+ "display": "standalone",
+ "background_color": "#14607f",
+ "theme_color": "#14607f",
+ "icons": [
+  {
+   "src": "golfmap.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "golfmap.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

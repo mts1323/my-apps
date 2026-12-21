@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script>
+// Opened from the home screen icon: go straight to the app.
+var APP="https://claude.ai/artifact/XBDadXHBDxx3dS788bQKum";
+if(/[?&]launch=1/.test(location.search)||matchMedia("(display-mode: standalone)").matches)location.replace(APP);
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Grocery List</title><meta name="theme-color" content="#0b8f63">
+<link rel="manifest" href="grocery.json"><link rel="icon" type="image/png" href="grocery.png"><link rel="apple-touch-icon" href="grocery.png">
+<style>:root{--c:#087a56}*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;font:17px/1.5 system-ui,sans-serif;color:#fff;background:var(--c);display:grid;place-items:center;padding:24px}
+main{width:100%;max-width:380px;text-align:center}img{display:block}h1{font-size:30px;line-height:1.15;margin:20px 0 6px}p{margin:0 0 18px}
+.ic{width:132px;height:132px;border-radius:32px;margin:auto;box-shadow:0 10px 30px #0006}
+.b{display:block;width:100%;font:inherit;font-weight:700;padding:15px;border-radius:14px;border:2px solid #fff;margin:0 0 12px;text-decoration:none;cursor:pointer}
+.p{background:#fff;color:#14171c}.s{background:none;color:#fff}:focus-visible{outline:3px solid #ffd34d;outline-offset:3px}[hidden]{display:none!important}a{color:#fff}</style></head><body><main>
+<img class="ic" src="grocery.png" alt=""><h1>Grocery List</h1>
+<p id="msg">In Chrome, tap ⋮, then <b>Add to home screen</b>, then <b>Install</b>.</p>
+<button class="b p" id="go" hidden>Install</button>
+<a class="b s" href="https://claude.ai/artifact/XBDadXHBDxx3dS788bQKum">Open without installing</a>
+<p><a href="./">All my apps</a></p>
+</main><script>
+var ev,go=document.getElementById("go"),msg=document.getElementById("msg");
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;go.hidden=false;msg.textContent="Add it to your home screen with its own icon."});
+go.onclick=function(){if(ev){ev.prompt();ev=null;go.hidden=true;msg.innerHTML="Closed the prompt? Tap ⋮, then <b>Add to home screen</b>."}};
+addEventListener("appinstalled",function(){go.hidden=true;msg.textContent="Installed. Look for the icon on your home screen or in your app list."});
+</script></body></html>

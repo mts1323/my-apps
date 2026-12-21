@@ -1,0 +1,24 @@
+{
+ "id": "./grocery.html",
+ "name": "Grocery List",
+ "short_name": "Grocery List",
+ "start_url": "./grocery.html?launch=1",
+ "scope": "./grocery.html",
+ "display": "standalone",
+ "background_color": "#0b8f63",
+ "theme_color": "#0b8f63",
+ "icons": [
+  {
+   "src": "grocery.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "grocery.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

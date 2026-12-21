@@ -1,0 +1,24 @@
+{
+ "id": "./greens.html",
+ "name": "Greens",
+ "short_name": "Greens",
+ "start_url": "./greens.html?launch=1",
+ "scope": "./greens.html",
+ "display": "standalone",
+ "background_color": "#1f6b3a",
+ "theme_color": "#1f6b3a",
+ "icons": [
+  {
+   "src": "greens.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "greens.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

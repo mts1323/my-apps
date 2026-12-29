@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Greens versions</title><meta name="theme-color" content="#12151b"><link rel="icon" type="image/png" href="greens.png">
+<style>*{box-sizing:border-box}body{margin:0;font:18px/1.4 system-ui,sans-serif;background:#12151b;color:#f3f5f9;padding:28px 18px}main{max-width:460px;margin:auto}h1{font-size:30px;line-height:1.15;margin:0 0 8px}p{margin:0 0 18px;color:#b6bdca}
+button{display:flex;align-items:center;gap:14px;width:100%;padding:16px;margin:0 0 12px;border-radius:18px;border:3px solid #1f242e;background:#1f242e;color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button[aria-checked=true]{border-color:#ffd51f}i{width:28px;height:28px;border-radius:50%;border:3px solid #8791a3;flex:none}button[aria-checked=true] i{border-color:#ffd51f;background:radial-gradient(#ffd51f 0 45%,#0000 50%)}
+b{display:block;font-size:20px}small{color:#b6bdca;font-size:16px}a{color:#f3f5f9}.open{display:block;text-align:center;font-weight:700;padding:15px;border-radius:14px;background:#ffd51f;color:#14171c;text-decoration:none;margin:8px 0 22px}:focus-visible{outline:3px solid #fff;outline-offset:3px}</style></head>
+<body><main><h1>Greens versions</h1><p>Pick the one your Greens icon opens on this phone.</p>
+<div role="radiogroup" aria-label="Version">
+<button role="radio" data-v="original"><i></i><span><b>Original</b><small>Your putt log, drawn from the greens book</small></span></button>
+<button role="radio" data-v="new"><i></i><span><b>New</b><small>Slopes and putt reads from the state survey</small></span></button></div>
+<p id="msg" role="status"></p><a class="open" id="open">Open it now</a>
+<p>Your saved putts stay in the original. Switching doesn’t change or move anything in either one.</p><p><a href="./">All my apps</a></p></main>
+<script>
+var VERSIONS={original:"https://claude.ai/artifact/XozCv55iwJKC9wrUBKwGtf",new:"https://claude.ai/artifact/3mT6J4rBgyNT6LEfqVT56F"},DEFAULT="original",KEY="greens-version";
+var buttons=[].slice.call(document.querySelectorAll("[data-v]")),msg=document.getElementById("msg");
+function show(v){buttons.forEach(function(b){b.setAttribute("aria-checked",b.dataset.v===v)});document.getElementById("open").href=VERSIONS[v];msg.textContent="Your icon opens the "+(v==="new"?"new":"original")+" version."}
+buttons.forEach(function(b){b.onclick=function(){
+  try{localStorage.setItem(KEY,b.dataset.v)}catch(e){}
+  var kept;try{kept=localStorage.getItem(KEY)}catch(e){}
+  show(b.dataset.v);
+  if(kept!==b.dataset.v)msg.textContent="This browser wouldn’t save your choice, so the icon won’t change. Open this page in Chrome, not in a private tab.";
+}});
+var now;try{now=localStorage.getItem(KEY)}catch(e){}
+show(Object.prototype.hasOwnProperty.call(VERSIONS,now)?now:DEFAULT);
+</script></body></html>

@@ -1,0 +1,24 @@
+{
+ "id": "./readthegreen.html",
+ "name": "Read the Green",
+ "short_name": "Read the Green",
+ "start_url": "./readthegreen.html?launch=1",
+ "scope": "./readthegreen.html",
+ "display": "standalone",
+ "background_color": "#1f1f1f",
+ "theme_color": "#1f1f1f",
+ "icons": [
+  {
+   "src": "readthegreen.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "readthegreen.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
